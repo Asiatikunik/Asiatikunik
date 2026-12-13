@@ -16,9 +16,9 @@ An inspectable CLI prototype for structured multi-model deliberation, determinis
 
 Agentic assistant exploring Docker isolation, persistent memory, human approval and secure tool execution.
 
-### FinOps Router — Private project
+### [FinOps Router](https://github.com/Asiatikunik/finops-router)
 
-Claude Code hooks for AI cost governance, using deterministic classification and non-blocking model-routing recommendations.
+Claude Code hooks for AI cost governance, using deterministic classification and non-blocking model-routing recommendations. Open source.
 
 ### Asian Lemon — Private project
 
