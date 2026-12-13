@@ -1,6 +1,6 @@
 # Duy Dang
 
-**Software Engineer | Technical Project Management | Data & GenAI**
+**Software Engineer | Technical Project Management | Data & GenAI | Java, Agentic AI & AI Governance**
 
 Software engineer with five years of Java and Spring Boot experience, primarily in financial services, including backend APIs, integration flows, batch processing and delivery in regulated environments.
 
